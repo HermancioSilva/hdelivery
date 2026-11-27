@@ -1,0 +1,65 @@
+{
+  "expo": {
+    "name": "H Delivery",
+    "slug": "hdelivery",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "hdelivery",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "icon": "./assets/expo.icon"
+    },
+    "android": {
+      "googleServicesFile": "./google-services.json",
+      "adaptiveIcon": {
+        "backgroundColor": "#6d28d9",
+        "foregroundImage": "./assets/images/icon.png",
+        "backgroundImage": "./assets/images/icon.png",
+        "monochromeImage": "./assets/images/icon.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.hermanciodasilva.hdelivery",
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyAv2VErzQr72xqYrwKl5NsLvVnTjhK2qbE"
+        }
+      }
+    },
+    "web": {
+      "output": "server",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#6d28d9",
+          "image": "./assets/images/fundo1.png",
+          "imageWidth": 100,
+          "imageHeight": 200
+        }
+      ],
+      "expo-sqlite",
+      "@react-native-community/datetimepicker",
+      "expo-status-bar",
+      "expo-web-browser",
+      "expo-image"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "c5f8426a-8701-4ceb-817a-4bcdfb1d359c"
+      }
+    }
+  }
+}

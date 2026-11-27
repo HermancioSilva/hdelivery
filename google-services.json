@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "190742946150",
+    "project_id": "h-delivery-271bf",
+    "storage_bucket": "h-delivery-271bf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:190742946150:android:72cba1c095d55e354d28a7",
+        "android_client_info": {
+          "package_name": "com.hermanciodasilva.hdelivery"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJhDQP0ADCdcyae0PzIzrWkBuZYuHOK_M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
